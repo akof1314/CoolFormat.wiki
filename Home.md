@@ -62,6 +62,13 @@ C++代码格式化后：
 
 ![](http://img.my.csdn.net/uploads/201303/14/1363273128_4897.png)
 
+### 3.6 作为插件 ###
+
+目前可以支持以下编辑器，作为其插件来使用：
+- [Visual Studio 2013](https://sourceforge.net/projects/coolformat/files/Plugins/VS/)
+- [Sublime Text](https://github.com/akof1314/Sublime-CoolFormat)
+- [Notepad++](https://sourceforge.net/projects/coolformat/files/Plugins/NPP/)
+
 # 四．常见问题 #
 ## 1.建议和BUG的提交 ##
 - 在GitHub上进行提交[https://github.com/akof1314/CoolFormat/issues](https://github.com/akof1314/CoolFormat/issues)
